@@ -40,6 +40,7 @@ module.exports = function (grunt) {
 
     grunt.loadTasks("tasks");
     grunt.loadNpmTasks("grunt-contrib-jshint");
+    grunt.loadNpmTasks("grunt-curl");
 
     grunt.registerTask("default", "jshint");
 };
