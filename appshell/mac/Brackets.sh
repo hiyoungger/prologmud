@@ -1,2 +1,2 @@
-#!/bin/sh
+#!/bin/bash
 open -a Brackets "$@"
