@@ -1,4 +1,4 @@
-# refactored
+# clustering
 
 This is the CEF3-based application shell for [Brackets](https://github.com/adobe/brackets). 
 
